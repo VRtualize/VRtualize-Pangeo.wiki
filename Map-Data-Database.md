@@ -1,8 +1,11 @@
-Database Schema Name: map_data
+## Database Schema Name: 
 
-Tables:
+**map_data**
 
-usgs_header_data
+
+## Tables:
+
+**usgs_header_data**
 
 | NCOLS        | NROWS     | XLLCORNER                             | YLLCORNER                             | CELLSIZE | NODATA_VALUE | BYTEORDER | elevation_data | id |
 |--------------|-----------|---------------------------------------|---------------------------------------|----------|--------------|-----------|----------------|----|
